@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Day Festival 2099</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <main class="container">
+        <header>
+            <h1>Festival Eletrônico</h1>
+            <img src="assets/img/warung-day-festival-mapa.jpg" alt="Imagem do Evento" width="900" height="600">
+        </header>
+
+        <section>
+            <h2>Vídeo Promocional</h2>
+            <iframe width="900" height="600" src="https://www.youtube.com/embed/ugU7YILUSN8?si=5oxfM1sv5fdEjcqp"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+
+        <section>
+            <h2>Ouça um Pouco Do Que Te Espera</h2>
+            <iframe data-testid="embed-iframe" style="border-radius:12px"
+                src="https://open.spotify.com/embed/track/2bidvM5hM1LGiEDkgp0EUz?utm_source=generator" width="100%"
+                height="152" frameBorder="0" allowfullscreen=""
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"></iframe>
+        </section>
+
+        <section>
+            <h2>Programação</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Horário</th>
+                        <th>Atração</th>
+                        <th>Palco</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>18:00</td>
+                        <td>Vintage Culture</td>
+                        <td>Warung Stage</td>
+                    </tr>
+                    <tr>
+                        <td>20:00</td>
+                        <td>Rufus Du Sol</td>
+                        <td>Ópera Stage</td>
+                    </tr>
+                    <tr>
+                        <td>22:00</td>
+                        <td>Colombo b2b Adriatique</td>
+                        <td>Pedreira Stage</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Formulário de Inscrição</h2>
+            <form>
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome" required><br><br>
+
+                <label for="email">E-mail:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="telefone">Telefone:</label><br>
+                <input type="tel" id="telefone" name="telefone"><br><br>
+
+                <p>Tipo de Ingresso:</p>
+                <div class="radio-group">
+                    <input type="radio" id="pista" name="ingresso" value="Pista" required>
+                    <label for="pista">Pista</label>
+                </div>
+                <div class="radio-group">
+                    <input type="radio" id="vip" name="ingresso" value="VIP">
+                    <label for="vip">VIP</label>
+                </div>
+                <div class="radio-group">
+                    <input type="radio" id="camarote" name="ingresso" value="Camarote">
+                    <label for="camarote">Camarote</label>
+                </div>
+
+                <div class="input-inline">
+                    <input type="checkbox" id="updates" name="updates">
+                    <label for="updates">Receber atualizações por e-mail</label>
+                </div>
+
+
+                <button type="submit">Enviar Inscrição</button>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>

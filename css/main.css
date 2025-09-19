@@ -1,0 +1,178 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9 url("../assets/img/beckgound-folhas.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+header {
+  margin-bottom: 30px;
+}
+header h1 {
+  color: #d32f2f;
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  padding: 15px 20px;
+  margin: 20px 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  letter-spacing: 2px;
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+header img {
+  border-radius: 10px;
+  margin-top: 10px;
+  max-width: 100%;
+}
+
+section {
+  margin-bottom: 40px;
+}
+section h2 {
+  color: #1976d2;
+  font-size: 2.2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  padding: 15px 20px;
+  margin: 20px 0;
+  letter-spacing: 1px;
+}
+section iframe {
+  max-width: 100%;
+}
+section table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+section table th,
+section table td {
+  padding: 12px 15px;
+  text-align: center;
+  border: 1px solid rgba(204, 204, 204, 0.6);
+}
+section table th {
+  background: rgba(25, 118, 210, 0.9);
+  color: white;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+section table tr:nth-child(even) {
+  background: rgba(238, 238, 238, 0.8);
+}
+section table tr:nth-child(odd) {
+  background: rgba(255, 255, 255, 0.8);
+}
+section table tr:hover {
+  background: rgba(25, 118, 210, 0.1);
+}
+section form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin: 0 auto;
+  max-width: 400px;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  box-sizing: border-box;
+}
+section form label {
+  margin: 5px 0;
+  font-weight: bold;
+  color: #1976d2;
+  font-size: 1.1rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+section form p {
+  font-weight: bold;
+  color: #d32f2f;
+  font-size: 1.2rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  margin: 15px 0 10px 0;
+  background: rgba(211, 47, 47, 0.1);
+  padding: 10px;
+  border-radius: 8px;
+  border-left: 4px solid #d32f2f;
+  width: calc(100% - 20px);
+}
+section form input,
+section form button {
+  padding: 8px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+section form input[type=radio] {
+  width: auto;
+  margin-right: 8px;
+  margin-bottom: 5px;
+  vertical-align: middle;
+}
+section form input[type=radio] + label {
+  display: inline-block;
+  margin-bottom: 8px;
+  vertical-align: middle;
+  width: auto;
+}
+section form .radio-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+section form .input-inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+  width: 100%;
+}
+section form .input-inline input[type=checkbox] {
+  margin: 0;
+  width: auto;
+  flex-shrink: 0;
+}
+section form .input-inline label {
+  margin: 0;
+  white-space: nowrap;
+  overflow: visible;
+  flex-grow: 1;
+}
+section form button {
+  background: #1976d2;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+section form button:hover {
+  background: rgb(22.2872340426, 105.1957446809, 187.2127659574);
+}
+
+/*# sourceMappingURL=main.css.map */
